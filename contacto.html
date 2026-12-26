@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Inscríbete o agenda tu clase de prueba en Ritmo & Movimiento Studio. Consulta nuestra ubicación, horarios de atención y redes sociales."
+    />
+    <title>Contacto | Ritmo &amp; Movimiento Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Corporate Navbar -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark fixed-top studio-navbar"
+        aria-label="Navegación principal"
+      >
+        <div class="container">
+          <a class="studio-brand" href="index.html">
+            <span class="studio-brand-mark" aria-hidden="true">
+              <i class="bi bi-music-note-beamed"></i>
+            </span>
+            <span>Ritmo &amp; Movimiento</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Abrir menú de navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 my-3 my-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="nosotros.html">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="clases.html">Clases y Estilos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="horarios.html">Horarios y Tarifas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+            <div class="ms-lg-3">
+              <a href="contacto.html" class="btn btn-accent btn-sm px-3 py-2">
+                Clase de Prueba
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page Header -->
+      <section class="page-header">
+        <div class="container position-relative z-1">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb breadcrumb-studio mb-3">
+              <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+            </ol>
+          </nav>
+          <h1 class="display-4 mb-3">Inscripción y Contacto</h1>
+          <p class="lead text-white-50 col-lg-7 mb-0">
+            Agenda tu clase de prueba gratuita o resuelve cualquier duda sobre
+            niveles, planes y eventos corporativos.
+          </p>
+        </div>
+      </section>
+
+      <!-- Enrollment Form + Studio Details -->
+      <section class="section-padding bg-warm-surface">
+        <div class="container">
+          <div class="row g-5">
+            <!-- Form Column -->
+            <div class="col-lg-7" data-reveal>
+              <div class="bg-white p-4 p-lg-5 rounded-4 border shadow-sm">
+                <span class="section-eyebrow">Formulario de Registro</span>
+                <h2 class="h3 mb-2">Reserva tu lugar en el estudio</h2>
+                <p class="small text-muted mb-4">
+                  Completa tus datos y nuestro equipo de coordinación académica
+                  confirmará tu horario.
+                </p>
+
+                <!-- Success Alert -->
+                <div
+                  id="formSuccessAlert"
+                  class="alert alert-success d-none mb-4"
+                  role="alert"
+                >
+                  <h4 class="alert-heading h6 fw-bold mb-1">
+                    <i class="bi bi-check-circle-fill me-2"></i>¡Solicitud enviada con éxito!
+                  </h4>
+                  <p id="formSuccessSummary" class="mb-0 small"></p>
+                </div>
+
+                <form id="enrollmentForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="fullName" class="form-label fw-semibold small">
+                        Nombre completo *
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="fullName"
+                        placeholder="Ej. Valeria Mendoza"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Ingresa tu nombre completo (mínimo 3 caracteres).
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="email" class="form-label fw-semibold small">
+                        Correo electrónico *
+                      </label>
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        placeholder="nombre@correo.com"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Ingresa un correo electrónico válido.
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="phone" class="form-label fw-semibold small">
+                        Teléfono / WhatsApp *
+                      </label>
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="phone"
+                        placeholder="+52 55 1234 5678"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Ingresa un teléfono válido (mínimo 8 dígitos).
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="ageGroup" class="form-label fw-semibold small">
+                        Categoría de edad *
+                      </label>
+                      <select class="form-select" id="ageGroup" required>
+                        <option value="" selected disabled>Selecciona una opción</option>
+                        <option value="Infantil (5–11 años)">Infantil (5–11 años)</option>
+                        <option value="Juvenil (12–17 años)">Juvenil (12–17 años)</option>
+                        <option value="Adultos (18+ años)">Adultos (18+ años)</option>
+                      </select>
+                      <div class="invalid-feedback">
+                        Selecciona una categoría de edad.
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="danceStyle" class="form-label fw-semibold small">
+                        Estilo de interés *
+                      </label>
+                      <select class="form-select" id="danceStyle" required>
+                        <option value="" selected disabled>Selecciona un estilo</option>
+                        <option value="Salsa">Salsa</option>
+                        <option value="Urbano">Urbano &amp; Hip-Hop</option>
+                        <option value="Contemporaneo">Danza Contemporánea</option>
+                        <option value="Ballet">Ballet Clásico</option>
+                      </select>
+                      <div class="invalid-feedback">
+                        Selecciona el estilo que te interesa.
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="preferredSchedule" class="form-label fw-semibold small">
+                        Horario preferido *
+                      </label>
+                      <select class="form-select" id="preferredSchedule" required>
+                        <option value="" selected disabled>Selecciona un turno</option>
+                        <option value="Vespertino (16:00 – 19:00)">Vespertino (16:00 – 19:00)</option>
+                        <option value="Nocturno (19:00 – 21:30)">Nocturno (19:00 – 21:30)</option>
+                        <option value="Sabatino (09:00 – 14:00)">Sabatino (09:00 – 14:00)</option>
+                      </select>
+                      <div class="invalid-feedback">
+                        Selecciona tu horario preferido.
+                      </div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="message" class="form-label fw-semibold small">
+                        Comentarios o experiencia previa (opcional)
+                      </label>
+                      <textarea
+                        class="form-control"
+                        id="message"
+                        rows="3"
+                        placeholder="Cuéntanos si ya tienes experiencia o si buscas un plan específico..."
+                      ></textarea>
+                    </div>
+
+                    <div class="col-12">
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          id="termsCheck"
+                          required
+                        />
+                        <label class="form-check-label small text-muted" for="termsCheck">
+                          Acepto el tratamiento de mis datos para coordinar mi
+                          inscripción o clase de prueba.
+                        </label>
+                        <div class="invalid-feedback">
+                          Debes aceptar este campo para enviar el formulario.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 pt-2">
+                      <button type="submit" class="btn btn-accent btn-lg w-100">
+                        Enviar Solicitud <i class="bi bi-send ms-2"></i>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Info & Map Column -->
+            <div class="col-lg-5" data-reveal>
+              <div class="bg-dark-studio text-white p-4 p-lg-5 rounded-4 mb-4">
+                <h2 class="h4 mb-4">Información Directa</h2>
+                <ul class="list-unstyled d-grid gap-3 mb-4 small">
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-geo-alt-fill text-accent fs-5"></i>
+                    <div>
+                      <strong class="d-block text-white">Dirección</strong>
+                      <span class="text-white-50">
+                        Av. Reforma 428, Piso 3, Col. Centro, Ciudad Central
+                      </span>
+                    </div>
+                  </li>
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-clock-fill text-accent fs-5"></i>
+                    <div>
+                      <strong class="d-block text-white">Horarios de Atención</strong>
+                      <span class="text-white-50">
+                        Lunes a Viernes: 8:00 – 21:30 hrs<br />
+                        Sábados: 9:00 – 17:00 hrs
+                      </span>
+                    </div>
+                  </li>
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-telephone-fill text-accent fs-5"></i>
+                    <div>
+                      <strong class="d-block text-white">Teléfono &amp; WhatsApp</strong>
+                      <span class="text-white-50">+52 (55) 4820-9130</span>
+                    </div>
+                  </li>
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-envelope-fill text-accent fs-5"></i>
+                    <div>
+                      <strong class="d-block text-white">Correo Electrónico</strong>
+                      <span class="text-white-50">hola@ritmoymovimiento.studio</span>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="pt-3 border-top border-secondary border-opacity-25">
+                  <div class="small text-white-50 mb-2">Síguenos en redes sociales</div>
+                  <div class="d-flex gap-2">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                      <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok">
+                      <i class="bi bi-tiktok"></i>
+                    </a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+                      <i class="bi bi-youtube"></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+                      <i class="bi bi-facebook"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Embedded Fictional Map -->
+              <div class="map-container">
+                <iframe
+                  title="Ubicación de Ritmo &amp; Movimiento Studio"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-99.1705%2C19.4235%2C-99.1565%2C19.4335&amp;layer=mapnik"
+                  loading="lazy"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Corporate Footer -->
+    <footer class="studio-footer">
+      <div class="container">
+        <div class="row g-4 pb-5">
+          <div class="col-lg-4">
+            <a class="studio-brand mb-3" href="index.html">
+              <span class="studio-brand-mark" aria-hidden="true">
+                <i class="bi bi-music-note-beamed"></i>
+              </span>
+              <span>Ritmo &amp; Movimiento Studio</span>
+            </a>
+            <p class="small mb-4">
+              Academia corporativa y artística dedicada a la enseñanza integral de
+              la danza desde 2014. Formamos bailarines apasionados en un entorno
+              seguro, inclusivo y de alto nivel técnico.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-2">
+            <h5>Navegación</h5>
+            <ul class="footer-links small">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="nosotros.html">Nosotros</a></li>
+              <li><a href="clases.html">Clases y Estilos</a></li>
+              <li><a href="horarios.html">Horarios y Tarifas</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <h5>Estilos Principales</h5>
+            <ul class="footer-links small">
+              <li><a href="clases.html?estilo=salsa">Salsa On1 &amp; Casino</a></li>
+              <li><a href="clases.html?estilo=urbano">Urbano &amp; Hip-Hop</a></li>
+              <li><a href="clases.html?estilo=contemporaneo">Danza Contemporánea</a></li>
+              <li><a href="clases.html?estilo=ballet">Ballet Clásico</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h5>Sede Central</h5>
+            <ul class="footer-links small">
+              <li>
+                <i class="bi bi-geo-alt text-accent me-2"></i>Av. Reforma 428,
+                Piso 3, Ciudad Central
+              </li>
+              <li>
+                <i class="bi bi-telephone text-accent me-2"></i>+52 (55) 4820-9130
+              </li>
+              <li>
+                <i class="bi bi-envelope text-accent me-2"></i>hola@ritmoymovimiento.studio
+              </li>
+              <li>
+                <i class="bi bi-clock text-accent me-2"></i>Lun–Vie: 8:00–21:30 · Sáb: 9:00–17:00
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-top border-secondary border-opacity-25 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+          <div>
+            &copy; <span data-current-year>2026</span> Ritmo &amp; Movimiento
+            Studio. Todos los derechos reservados.
+          </div>
+          <div class="d-flex gap-3">
+            <a href="contacto.html" class="text-white-50 text-decoration-none">Reglamento del Estudio</a>
+            <a href="contacto.html" class="text-white-50 text-decoration-none">Aviso de Privacidad</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="backToTopBtn"
+      class="back-to-top"
+      aria-label="Volver arriba"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

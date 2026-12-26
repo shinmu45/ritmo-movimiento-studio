@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ritmo & Movimiento Studio — Academia profesional de baile en Salsa, Urbano, Contemporáneo y Ballet para todas las edades y niveles."
+    />
+    <title>Inicio | Ritmo &amp; Movimiento Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Corporate Navbar -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark fixed-top studio-navbar"
+        aria-label="Navegación principal"
+      >
+        <div class="container">
+          <a class="studio-brand" href="index.html">
+            <span class="studio-brand-mark" aria-hidden="true">
+              <i class="bi bi-music-note-beamed"></i>
+            </span>
+            <span>Ritmo &amp; Movimiento</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Abrir menú de navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 my-3 my-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="nosotros.html">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="clases.html">Clases y Estilos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="horarios.html">Horarios y Tarifas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+            <div class="ms-lg-3">
+              <a href="contacto.html" class="btn btn-accent btn-sm px-3 py-2">
+                Clase de Prueba
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <img
+          src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=1800&q=80"
+          alt="Bailarines ensayando en estudio profesional iluminado"
+          class="hero-bg-image"
+        />
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <span class="section-eyebrow">Academia de Danza Contemporánea y Urbana</span>
+              <h1 class="hero-title">
+                Encuentra tu pulso. <br />
+                Domina el <span class="text-accent">escenario</span>.
+              </h1>
+              <p class="lead text-white-50 mb-4 col-lg-10">
+                Formación técnica y artística en Salsa, Urbano, Contemporáneo y
+                Ballet Clásico. Clases diseñadas para despertar tu expresión
+                corporal desde tu primera sesión, sin importar tu nivel.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a href="clases.html" class="btn btn-accent btn-lg">
+                  Explorar Clases <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+                <a href="contacto.html" class="btn btn-outline-light-studio btn-lg">
+                  Agendar Prueba Gratis
+                </a>
+              </div>
+
+              <div class="row g-4 hero-stats">
+                <div class="col-4 col-sm-3">
+                  <div class="hero-stat-number">12+</div>
+                  <div class="small text-white-50">Años de trayectoria</div>
+                </div>
+                <div class="col-4 col-sm-3">
+                  <div class="hero-stat-number">18</div>
+                  <div class="small text-white-50">Instructores activos</div>
+                </div>
+                <div class="col-4 col-sm-4">
+                  <div class="hero-stat-number">450+</div>
+                  <div class="small text-white-50">Alumnos formándose</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Dance Styles -->
+      <section class="section-padding bg-warm-surface">
+        <div class="container">
+          <div class="row align-items-end mb-5 g-3" data-reveal>
+            <div class="col-lg-7">
+              <span class="section-eyebrow">Nuestros Pilares</span>
+              <h2 class="display-5 mb-0">Estilos de baile destacados</h2>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+              <a href="clases.html" class="btn btn-outline-studio">
+                Ver catálogo completo <i class="bi bi-grid ms-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <!-- Salsa -->
+            <div class="col-md-6 col-xl-3" data-reveal>
+              <article class="studio-card d-flex flex-column">
+                <div class="studio-card-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=80"
+                    alt="Pareja bailando salsa con energía"
+                  />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <div class="mb-2">
+                    <span class="style-badge">Latino &amp; Social</span>
+                  </div>
+                  <h3 class="h4 mb-2">Salsa</h3>
+                  <p class="text-muted small mb-4 flex-grow-1">
+                    Musicalidad, giros limpios, conexión en pareja y sabor
+                    caribeño en estilos On1 y Casino.
+                  </p>
+                  <a
+                    href="clases.html?estilo=salsa"
+                    class="fw-semibold text-accent text-decoration-none"
+                  >
+                    Ver programas <i class="bi bi-arrow-right ms-1"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Urbano -->
+            <div class="col-md-6 col-xl-3" data-reveal>
+              <article class="studio-card d-flex flex-column">
+                <div class="studio-card-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=80"
+                    alt="Bailarín ejecutando coreografía urbana"
+                  />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <div class="mb-2">
+                    <span class="style-badge">Street &amp; Groove</span>
+                  </div>
+                  <h3 class="h4 mb-2">Urbano</h3>
+                  <p class="text-muted small mb-4 flex-grow-1">
+                    Hip-Hop, Commercial Dance y House con enfoque en groove,
+                    aislamientos y presencia escénica.
+                  </p>
+                  <a
+                    href="clases.html?estilo=urbano"
+                    class="fw-semibold text-accent text-decoration-none"
+                  >
+                    Ver programas <i class="bi bi-arrow-right ms-1"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Contemporáneo -->
+            <div class="col-md-6 col-xl-3" data-reveal>
+              <article class="studio-card d-flex flex-column">
+                <div class="studio-card-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=80"
+                    alt="Bailarina de danza contemporánea en movimiento fluido"
+                  />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <div class="mb-2">
+                    <span class="style-badge">Expresión &amp; Floorwork</span>
+                  </div>
+                  <h3 class="h4 mb-2">Contemporáneo</h3>
+                  <p class="text-muted small mb-4 flex-grow-1">
+                    Fluidez orgánica, trabajo de piso, respiración y narrativa
+                    corporal libre de rigidez.
+                  </p>
+                  <a
+                    href="clases.html?estilo=contemporaneo"
+                    class="fw-semibold text-accent text-decoration-none"
+                  >
+                    Ver programas <i class="bi bi-arrow-right ms-1"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Ballet -->
+            <div class="col-md-6 col-xl-3" data-reveal>
+              <article class="studio-card d-flex flex-column">
+                <div class="studio-card-img-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80"
+                    alt="Clase de ballet clásico en barra"
+                  />
+                </div>
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                  <div class="mb-2">
+                    <span class="style-badge">Técnica Clásica</span>
+                  </div>
+                  <h3 class="h4 mb-2">Ballet</h3>
+                  <p class="text-muted small mb-4 flex-grow-1">
+                    Alineación postural, fuerza, elongación y precisión técnica
+                    para niños, jóvenes y adultos.
+                  </p>
+                  <a
+                    href="clases.html?estilo=ballet"
+                    class="fw-semibold text-accent text-decoration-none"
+                  >
+                    Ver programas <i class="bi bi-arrow-right ms-1"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Studio Experience Pillars -->
+      <section class="section-padding bg-white border-top border-bottom">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5" data-reveal>
+              <span class="section-eyebrow">Por qué elegirnos</span>
+              <h2 class="display-6 mb-3">
+                Metodología real en salones diseñados para cuidar tu cuerpo
+              </h2>
+              <p class="text-muted mb-4">
+                Cada detalle de Ritmo &amp; Movimiento Studio está pensado para
+                que avances con seguridad, técnica sólida y una comunidad que
+                impulsa tu talento.
+              </p>
+              <a href="nosotros.html" class="btn btn-accent">
+                Conocer la academia
+              </a>
+            </div>
+            <div class="col-lg-7" data-reveal>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="p-4 rounded-4 bg-warm-surface h-100 border">
+                    <i class="bi bi-layers fs-2 text-accent mb-3 d-block"></i>
+                    <h3 class="h5">Pisos flotantes profesionales</h3>
+                    <p class="small text-muted mb-0">
+                      Superficies Harlequin con amortiguación de impacto para
+                      proteger rodillas y tobillos en cada ensayo.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-4 rounded-4 bg-warm-surface h-100 border">
+                    <i class="bi bi-people fs-2 text-accent mb-3 d-block"></i>
+                    <h3 class="h5">Grupos reducidos</h3>
+                    <p class="small text-muted mb-0">
+                      Cupos limitados por clase para garantizar correcciones
+                      personalizadas y seguimiento cercano.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-4 rounded-4 bg-warm-surface h-100 border">
+                    <i class="bi bi-award fs-2 text-accent mb-3 d-block"></i>
+                    <h3 class="h5">Docentes en activo</h3>
+                    <p class="small text-muted mb-0">
+                      Coreógrafos y bailarines profesionales con experiencia en
+                      teatros, giras y competencias internacionales.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-4 rounded-4 bg-warm-surface h-100 border">
+                    <i class="bi bi-calendar2-check fs-2 text-accent mb-3 d-block"></i>
+                    <h3 class="h5">Horarios flexibles</h3>
+                    <p class="small text-muted mb-0">
+                      Turnos matutinos, vespertinos y sabatinos con planes
+                      mensuales, bonos o clases sueltas.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Carousel -->
+      <section class="section-padding bg-dark-studio">
+        <div class="container">
+          <div class="text-center mb-5" data-reveal>
+            <span class="section-eyebrow">Voces de la Comunidad</span>
+            <h2 class="display-6 text-white">Lo que dicen nuestros alumnos</h2>
+          </div>
+
+          <div
+            id="testimonialsCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+            data-reveal
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="testimonial-card text-center">
+                  <div class="text-warning mb-3" aria-label="5 de 5 estrellas">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="fs-5 text-white mb-4">
+                    “Llegué sin saber dar un paso básico de salsa y hoy disfruto
+                    bailar social cada fin de semana. La paciencia de los
+                    profesores y la energía del grupo hacen que cada clase sea el
+                    mejor momento de mi día.”
+                  </p>
+                  <div class="d-inline-flex align-items-center gap-3 text-start">
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+                      alt="Retrato de Valeria Mendoza"
+                      class="testimonial-avatar"
+                    />
+                    <div>
+                      <div class="fw-bold text-white">Valeria Mendoza</div>
+                      <div class="small text-white-50">
+                        Alumna de Salsa Intermedio · 2 años en el estudio
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="testimonial-card text-center">
+                  <div class="text-warning mb-3" aria-label="5 de 5 estrellas">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="fs-5 text-white mb-4">
+                    “El nivel técnico en Urbano y Contemporáneo es increíble. Me
+                    ayudó a preparar mi audición universitaria con una base de
+                    floorwork y control escénico que nunca había logrado por mi
+                    cuenta.”
+                  </p>
+                  <div class="d-inline-flex align-items-center gap-3 text-start">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+                      alt="Retrato de Mateo Rojas"
+                      class="testimonial-avatar"
+                    />
+                    <div>
+                      <div class="fw-bold text-white">Mateo Rojas</div>
+                      <div class="small text-white-50">
+                        Alumno de Urbano Avanzado · Plan Pro
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="testimonial-card text-center">
+                  <div class="text-warning mb-3" aria-label="5 de 5 estrellas">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="fs-5 text-white mb-4">
+                    “Inscribí a mi hija en Ballet Infantil y el cambio en su
+                    postura, disciplina y confianza ha sido maravilloso. Además,
+                    las instalaciones son impecables y muy seguras.”
+                  </p>
+                  <div class="d-inline-flex align-items-center gap-3 text-start">
+                    <img
+                      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80"
+                      alt="Retrato de Carolina Herrera"
+                      class="testimonial-avatar"
+                    />
+                    <div>
+                      <div class="fw-bold text-white">Carolina Herrera</div>
+                      <div class="small text-white-50">
+                        Madre de alumna · Programa Ballet Kids
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialsCarousel"
+              data-bs-slide="prev"
+              aria-label="Testimonio anterior"
+            >
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialsCarousel"
+              data-bs-slide="next"
+              aria-label="Siguiente testimonio"
+            >
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call To Action Banner -->
+      <section class="py-5 bg-accent text-white" style="background-color: var(--rm-accent);">
+        <div class="container py-3">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <h2 class="h1 mb-2">¿Listo para dar tu primer paso?</h2>
+              <p class="mb-0 text-white-50 fs-5">
+                Reserva tu primera clase de prueba sin costo y descubre el estilo
+                ideal para ti.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="horarios.html" class="btn btn-light btn-lg fw-bold me-2 mb-2 mb-sm-0">
+                Ver Horarios
+              </a>
+              <a href="contacto.html" class="btn btn-dark btn-lg fw-bold">
+                Inscribirme
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Corporate Footer -->
+    <footer class="studio-footer">
+      <div class="container">
+        <div class="row g-4 pb-5">
+          <div class="col-lg-4">
+            <a class="studio-brand mb-3" href="index.html">
+              <span class="studio-brand-mark" aria-hidden="true">
+                <i class="bi bi-music-note-beamed"></i>
+              </span>
+              <span>Ritmo &amp; Movimiento Studio</span>
+            </a>
+            <p class="small mb-4">
+              Academia corporativa y artística dedicada a la enseñanza integral de
+              la danza desde 2014. Formamos bailarines apasionados en un entorno
+              seguro, inclusivo y de alto nivel técnico.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-2">
+            <h5>Navegación</h5>
+            <ul class="footer-links small">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="nosotros.html">Nosotros</a></li>
+              <li><a href="clases.html">Clases y Estilos</a></li>
+              <li><a href="horarios.html">Horarios y Tarifas</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <h5>Estilos Principales</h5>
+            <ul class="footer-links small">
+              <li><a href="clases.html?estilo=salsa">Salsa On1 &amp; Casino</a></li>
+              <li><a href="clases.html?estilo=urbano">Urbano &amp; Hip-Hop</a></li>
+              <li><a href="clases.html?estilo=contemporaneo">Danza Contemporánea</a></li>
+              <li><a href="clases.html?estilo=ballet">Ballet Clásico</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h5>Sede Central</h5>
+            <ul class="footer-links small">
+              <li>
+                <i class="bi bi-geo-alt text-accent me-2"></i>Av. Reforma 428,
+                Piso 3, Ciudad Central
+              </li>
+              <li>
+                <i class="bi bi-telephone text-accent me-2"></i>+52 (55) 4820-9130
+              </li>
+              <li>
+                <i class="bi bi-envelope text-accent me-2"></i>hola@ritmoymovimiento.studio
+              </li>
+              <li>
+                <i class="bi bi-clock text-accent me-2"></i>Lun–Vie: 8:00–21:30 · Sáb: 9:00–17:00
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-top border-secondary border-opacity-25 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+          <div>
+            &copy; <span data-current-year>2026</span> Ritmo &amp; Movimiento
+            Studio. Todos los derechos reservados.
+          </div>
+          <div class="d-flex gap-3">
+            <a href="contacto.html" class="text-white-50 text-decoration-none">Reglamento del Estudio</a>
+            <a href="contacto.html" class="text-white-50 text-decoration-none">Aviso de Privacidad</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button
+      type="button"
+      id="backToTopBtn"
+      class="back-to-top"
+      aria-label="Volver arriba"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom App JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
